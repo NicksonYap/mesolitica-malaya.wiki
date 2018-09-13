@@ -2,7 +2,7 @@ We are using ```Pytest``` to test our code and discover code tested coverages.
 
 ## How-to-test
 
-Make sure ```tests/``` inside Malaya directory,
+Make sure [tests/](../tree/master/tests) inside Malaya directory,
 ```bash
 rm -rf htmlcov && pytest --cov=malaya/ tests/ --cov-report term --cov-report html
 ```
