@@ -31,8 +31,7 @@ Documentations for these state-of-arts will be released soon, hopefully, erm.
 
 Train your own labelled corpus on scikit-learn multinomial model.
 
-```python
-'''
+```text
 corpus, list of (text,label), or string directory of,
 
 location
@@ -49,7 +48,6 @@ else the vectorization technique will use CountVectorizer
 split_size, float between [0,1.0], split size for training and testing batch. if split_size == 0.2,
 80% of the corpus will be use to train, 20% will be use for testing, if None,
 no splitting will done.
-'''
 ```
 
 this function will returns [USER_BAYES](#user_bayes) object.
@@ -82,7 +80,7 @@ else the method will return list of result (string).
 '''
 ```
 
-<a name="user_XGB" href="#user_XGB">#</a> malaya.<b>USER_XGB</b>(<i>multinomial</i>, <i>labels</i>, <i>vectorization</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/language_detection.py "Source")
+<a name="user_xgb" href="#user_xgb">#</a> malaya.<b>USER_XGB</b>(<i>multinomial</i>, <i>labels</i>, <i>vectorization</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/language_detection.py "Source")
 
 An implementation class for xgboost model. Has 2 methods supported.
 
