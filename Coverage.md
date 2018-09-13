@@ -7,7 +7,7 @@ Make sure ```tests/``` inside Malaya directory,
 rm -rf htmlcov && pytest --cov=malaya/ tests/ --cov-report term --cov-report html
 ```
 
-After that coverage reports will be generated inside [htmlcov](../../tree/master/htmlcov), you can simply open [htmlcov/index.html](../../blob/master/htmlcov/index.html)
+After that coverage reports will be generated inside [htmlcov](../tree/master/htmlcov), you can simply open [htmlcov/index.html](../blob/master/htmlcov/index.html)
 
-Or if you just want to check the coverage, simply open [htmlcov/index.html](../../blob/master/htmlcov/index.html)
+Or if you just want to check the coverage, simply open [htmlcov/index.html](../blob/master/htmlcov/index.html)
 
