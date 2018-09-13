@@ -46,6 +46,12 @@ Deep learning Malaya trained on CUDA 8.0 and Tensorflow 1.5, supposedly any new 
 
 Malaya depends on scikit-learn 0.19.1, any upper versions not recommended.
 
+## Contribution
+
+We also trying to expand Malaya team, we are open for any contribution or donation!
+
+We don't care your programming skills, anyone can improve Malaya.
+
 ## Disclaimer
 
 Most of the data gathered using crawlers crawled through targeted malaysia websites. I am not aware of any data protection.
