@@ -8,6 +8,52 @@
 * Pre-trained Extreme Gradient model
 * Self-train Multinomial model
 
+<a name="pretrained_bayes_sentiment" href="#pretrained_bayes_sentiment">#</a> malaya.<b>pretrained_bayes_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
+
+Loads a [pre-trained multinomial model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-bayes-sentiment.ipynb) and returns [USER_BAYES](#user_bayes) object.
+
+<a name="pretrained_xgb_sentiment" href="#pretrained_xgb_sentiment">#</a> malaya.<b>pretrained_xgb_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
+
+Loads a [pre-trained XGB model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-xgb-sentiment.ipynb) and returns [USER_XGB](#user_xgb) object.
+
+<a name="deep_sentiment" href="#deep_sentiment">#</a> malaya.<b>deep_sentiment</b>(<i>model='bahdanau'</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
+
+Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/blob/master/sentiment/) and returns [deep_sentiment](#deep_sentiment_object) object.
+
+Supported model,
+```python
+['bahdanau','attention','luong','normal']
+```
+
+Documentations for these state-of-arts will be released soon, hopefully, erm.
+
+<a name="bayes_sentiment" href="#bayes_sentiment">#</a> malaya.<b>bayes_sentiment</b>(<i>corpus</i>,<i>cleaning=True</i>, <i>stemming=True</i>, <i>vector='tfidf'</i>, <i>split_size=0.2</i>, <i>**kwargs</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
+
+Train your own labelled corpus on scikit-learn multinomial model.
+
+```python
+'''
+corpus, list of (text,label), or string directory of,
+
+location
+    - kerajaan
+      - text.txt
+    - pembangkang
+      - text.txt
+
+cleaning, a boolean. if True, your corpus will be clean using text_functions.deep_sentiment_textcleaning
+stemming, a boolean. if True, your corpus will be stem using stemmer.naive_stemmer
+vector, a string, only supported ['tfidf','bow'], if vector == 'tfidf', 
+the vectorization technique will use TfidfVectorizer, 
+else the vectorization technique will use CountVectorizer
+split_size, float between [0,1.0], split size for training and testing batch. if split_size == 0.2,
+80% of the corpus will be use to train, 20% will be use for testing, if None,
+no splitting will done.
+'''
+```
+
+this function will returns [USER_BAYES](#user_bayes) object.
+
 <a name="user_bayes" href="#user_bayes">#</a> malaya.<b>USER_BAYES</b>(<i>multinomial</i>, <i>labels</i>, <i>vectorization</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/language_detection.py "Source")
 
 An implementation class for scikit-learn multinomial model. Has 2 methods supported.
@@ -93,49 +139,3 @@ the result will return list of {'negative':float, 'positive',float, 'attention':
 else the result will return list of {'negative':float, 'positive',float}
 '''
 ```
-
-<a name="pretrained_bayes_sentiment" href="#pretrained_bayes_sentiment">#</a> malaya.<b>pretrained_bayes_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
-
-Loads a [pre-trained multinomial model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-bayes-sentiment.ipynb) and returns [USER_BAYES](#user_bayes) object.
-
-<a name="pretrained_xgb_sentiment" href="#pretrained_xgb_sentiment">#</a> malaya.<b>pretrained_xgb_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
-
-Loads a [pre-trained XGB model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-xgb-sentiment.ipynb) and returns [USER_XGB](#user_xgb) object.
-
-<a name="deep_sentiment" href="#deep_sentiment">#</a> malaya.<b>deep_sentiment</b>(<i>model='bahdanau'</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
-
-Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/blob/master/sentiment/) and returns [deep_sentiment](#deep_sentiment_object) object.
-
-Supported model,
-```python
-['bahdanau','attention','luong','normal']
-```
-
-Documentations for these state-of-arts will be released soon, hopefully, erm.
-
-<a name="bayes_sentiment" href="#bayes_sentiment">#</a> malaya.<b>bayes_sentiment</b>(<i>corpus</i>,<i>cleaning=True</i>, <i>stemming=True</i>, <i>vector='tfidf'</i>, <i>split_size=0.2</i>, <i>**kwargs</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
-
-Train your own labelled corpus on scikit-learn multinomial model.
-
-```python
-'''
-corpus, list of (text,label), or string directory of,
-
-location
-    - kerajaan
-      - text.txt
-    - pembangkang
-      - text.txt
-
-cleaning, a boolean. if True, your corpus will be clean using text_functions.deep_sentiment_textcleaning
-stemming, a boolean. if True, your corpus will be stem using stemmer.naive_stemmer
-vector, a string, only supported ['tfidf','bow'], if vector == 'tfidf', 
-the vectorization technique will use TfidfVectorizer, 
-else the vectorization technique will use CountVectorizer
-split_size, float between [0,1.0], split size for training and testing batch. if split_size == 0.2,
-80% of the corpus will be use to train, 20% will be use for testing, if None,
-no splitting will done.
-'''
-```
-
-this function will returns [USER_BAYES](#user_bayes) object.
