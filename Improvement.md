@@ -18,4 +18,4 @@ We are trying to deliver as best as we can for the developers.
 
 - [ ] Add Interactive visualization using Matplotlib, Seaborn, and Plotly
 
-We are open for any suggestions or ideas for improvement!
+#### We are open for any suggestions or ideas for improvement!
