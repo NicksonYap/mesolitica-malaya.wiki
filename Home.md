@@ -2,7 +2,7 @@ Malaya (Ma-la-ya) is a Python library for Bahasa Malaysia Natural Language Proce
 
 ## Getting Started
 
-You can check ```/example``` directory for a quick start.
+You can check [example/](../tree/master/example) directory for a quick start.
 
 ## Installation
 
