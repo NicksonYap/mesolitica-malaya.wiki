@@ -1,5 +1,3 @@
-# Malaya Coverage
-
 We are using ```Pytest``` to test our code and discover code tested coverages.
 
 ## How-to-test
