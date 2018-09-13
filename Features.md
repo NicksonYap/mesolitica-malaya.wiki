@@ -1,5 +1,3 @@
-# Features of Malaya
-
 #### 1. Entities Recognition
 
 * Multinomial
