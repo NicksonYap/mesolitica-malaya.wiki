@@ -1,5 +1,3 @@
-# Future Improvement
-
 We are trying to deliver as best as we can for the developers.
 
 - [ ] Deep learning models for POS recognition 
