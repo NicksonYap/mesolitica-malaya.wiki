@@ -12,7 +12,7 @@ We are trying to deliver as best as we can for the developers.
 
 - [ ] At-least 3 cross-validation and apply early-stopping for our deep learning training sessions
 
-- [ ] Add conservative and liberal perspective analysis
+- [ ] Add government and opposition analysis
 
 - [ ] Add Interactive visualization using Matplotlib, Seaborn, and Plotly
 
