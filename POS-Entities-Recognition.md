@@ -27,7 +27,7 @@ def predict(string)
 
 '''
 string, a string.
-this method will return a list of(entitiy, pos)
+this method will return a list of(word, entity, pos)
 '''
 ```
 
