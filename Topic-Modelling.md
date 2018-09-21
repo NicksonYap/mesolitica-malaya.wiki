@@ -45,7 +45,7 @@ stop_words, list of stop words. default is text_functions.STOPWORDS.
 
 <a name="TOPIC" href="#TOPIC">#</a> malaya.<b>TOPIC</b>(<i>features</i>, <i>comp</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/topic_modelling.py "Source")
 
-An implementation class for Topic Modelling. Has 1 method supported.
+An implementation class for Topic Modelling. Has 3 method supported.
 
 To model topics
 ```python
@@ -55,3 +55,20 @@ def get_topics(len_topic)
 len_topics, an integer. length of each topics. if 10, each topics supposedly have 10 words.
 '''
 ```
+
+To print topics
+```python
+def print_topics(len_topic)
+
+'''
+len_topics, an integer, length of modelled topics you want to print.
+'''
+```
+
+To print related top-k sentences
+```python
+def get_sentences(len_sentence, k=0)
+
+'''
+len_sentences, an integer, length of list sentences you want to print based on topics.
+k, an integer, chosen topics from print_topics()
