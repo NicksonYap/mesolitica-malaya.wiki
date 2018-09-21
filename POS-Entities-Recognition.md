@@ -13,7 +13,7 @@ Supported model,
 
 <a name="deep_pos_entities" href="#deep_pos_entities">#</a> malaya.<b>deep_pos_entities</b>(<i>model='attention'</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/pos_entities.py "Source")
 
-Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/blob/master/entities-pos/) and returns [DEEP_MODELS](#DEEP_MODELS) object.
+Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/tree/master/session/entities-pos) and returns [DEEP_MODELS](#DEEP_MODELS) object.
 
 Documentations for these state-of-arts will be released soon, hopefully, erm.
 
