@@ -1,7 +1,7 @@
 ## Models supported
 
 * Multinomial
-Extreme gradient boosting
+* Extreme gradient boosting
 * Char Bidirectional
 * Word Sequence CRF Bidirectional
 * Concat Word and Char CRF Bidirectional
