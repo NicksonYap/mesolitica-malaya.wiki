@@ -10,6 +10,8 @@ You can check [example/](../tree/master/example) directory for a quick start.
 ```bash
 pip install scikit-learn==0.19.1 requests fuzzywuzzy tqdm
 pip nltk unidecode numpy scipy python-levenshtein pandas xgboost==0.80
+pip install install keras==2.2.2
+pip install git+https://www.github.com/keras-team/keras-contrib.git
 python -m nltk.downloader punkt
 ```
 
