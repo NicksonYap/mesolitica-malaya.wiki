@@ -1,19 +1,19 @@
 We are trying to deliver as best as we can for the developers.
 
-- [ ] Deep learning models for POS recognition 
+- [x] Deep learning models for POS recognition 
 
-- [ ] Deep learning models for Entities recognition
+- [x] Deep learning models for Entities recognition
 
 - [ ] Deep learning models for Topic Modelling
 
 - [ ] Deep learning models for Summarization
 
-- [ ] Shuffles texts for Topic Modelling based on POS structure
-
-- [ ] At-least 3 cross-validation and apply early-stopping for our deep learning training sessions
+- [x] Cross-validate on our training models
 
 - [ ] Add government and opposition analysis
 
 - [ ] Add Interactive visualization using Matplotlib, Seaborn, and Plotly
+
+- [ ] Entities extraction for chat system (person, action, object, location, date, time)
 
 #### We are open for any suggestions or ideas for improvement!
