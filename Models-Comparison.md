@@ -15,7 +15,7 @@
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/entities-comparison.png" width="50%" />
+    <img src="http://huseinhouse.com/img/entities-comparison.png" width="60%" />
 </p>
 
 <details><summary>Multinomial</summary>
@@ -117,7 +117,7 @@ organization       1.00      1.00      1.00     12525
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/pos-comparison.png" width="50%" />
+    <img src="http://huseinhouse.com/img/pos-comparison.png" width="60%" />
 </p>
 
 <details><summary>Multinomial</summary>
@@ -249,7 +249,7 @@ organization       1.00      1.00      1.00     12525
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/language-detection.png" width="50%" />
+    <img src="http://huseinhouse.com/img/language-detection.png" width="60%" />
 </p>
 
 <details><summary>Multinomial</summary>
@@ -285,7 +285,7 @@ avg / total       1.00      1.00      1.00     48983
 Higher is better. The accuracy tested on 100% of the dataset, same goes during training session.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/entities-pos-comparsion.png" width="50%" />
+    <img src="http://huseinhouse.com/img/entities-pos-comparsion.png" width="60%" />
 </p>
 
 <details><summary>Dynamic</summary>
@@ -442,7 +442,7 @@ avg / total       1.00      1.00      1.00    299520
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/sentiment-analysis.png" width="50%" />
+    <img src="http://huseinhouse.com/img/sentiment-analysis.png" width="60%" />
 </p>
 
 <details><summary>multinomial</summary>
@@ -479,7 +479,7 @@ avg / total       0.66      0.62      0.51       737
 Lower is better. The accuracy tested on 10% of the dataset. 90% of it to train, 10% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/word2vec.png" width="50%" />
+    <img src="http://huseinhouse.com/img/word2vec.png" width="60%" />
 </p>
 
 <details><summary>32</summary>
