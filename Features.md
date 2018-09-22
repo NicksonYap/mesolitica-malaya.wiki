@@ -1,6 +1,10 @@
 #### 1. Entities Recognition
 
 * Multinomial
+* Extreme gradient boosting
+* Char Bidirectional
+* Word Sequence CRF Bidirectional
+* Concat Word and Char CRF Bidirectional
 
 #### 2. Language Detection
 
@@ -28,6 +32,11 @@
 #### 6. POS Recognition
 
 * Regex based
+* Multinomial
+* Extreme gradient boosting
+* Char Bidirectional
+* Word Sequence CRF Bidirectional
+* Concat Word and Char CRF Bidirectional
 
 #### 7. Sentiment Analysis
 
