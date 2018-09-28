@@ -3,7 +3,8 @@
 * RNN LSTM Deep learning model with Bahdanau attention
 * RNN LSTM Deep learning model with Luong attention
 * RNN LSTM Deep learning model with Hierarchy attention
-* RNN LSTM Deep learning model
+* RNN LSTM Bidirectional Deep learning model
+* Fast-text Deep learning model
 * Pre-trained Multinomial model
 * Pre-trained Extreme Gradient model
 * Self-train Multinomial model
@@ -22,10 +23,8 @@ Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/blob
 
 Supported model,
 ```python
-['bahdanau','attention','luong','normal']
+['bahdanau','hierarchical','luong','bidirectional','fast-text']
 ```
-
-Documentations for these state-of-arts will be released soon, hopefully, erm.
 
 <a name="bayes_sentiment" href="#bayes_sentiment">#</a> malaya.<b>bayes_sentiment</b>(<i>corpus</i>,<i>cleaning=True</i>, <i>stemming=True</i>, <i>vector='tfidf'</i>, <i>split_size=0.2</i>, <i>**kwargs</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
 
