@@ -43,7 +43,8 @@
 * RNN LSTM Deep learning model with Bahdanau attention
 * RNN LSTM Deep learning model with Luong attention
 * RNN LSTM Deep learning model with Hierarchy attention
-* RNN LSTM Deep learning model
+* RNN LSTM Deep learning model (Bidirectional)
+* Fast-text Deep learning model
 * Pre-trained Multinomial model
 * Pre-trained Extreme Gradient model
 * Self-train Multinomial model
@@ -51,6 +52,8 @@
 #### 8. Stemmer
 
 * Regex based
+* [Sastrawi](https://github.com/har07/PySastrawi)
+* Deep learning model
 
 #### 9. Summarization
 
