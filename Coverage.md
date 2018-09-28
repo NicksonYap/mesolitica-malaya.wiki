@@ -11,4 +11,4 @@ After that coverage reports will be generated inside [htmlcov](../tree/master/ht
 
 Or if you just want to check the coverage, simply open [htmlcov/index.html](../blob/master/htmlcov/index.html)
 
-[![Coverage Status-90](https://s3.amazonaws.com/assets.coveralls.io/badges/coveralls_98.svg)](https://coveralls.io/github/DevconX/Malaya?branch=master)
+![Coverage Status-98](https://s3.amazonaws.com/assets.coveralls.io/badges/coveralls_98.svg)
