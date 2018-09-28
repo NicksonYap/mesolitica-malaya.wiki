@@ -11,6 +11,7 @@ You can check [example/](../tree/master/example) directory for a quick start.
 pip install scikit-learn==0.19.1 requests fuzzywuzzy tqdm
 pip nltk unidecode numpy scipy python-levenshtein pandas xgboost==0.80
 pip install install keras==2.2.2
+pip install PySastrawi
 pip install git+https://www.github.com/keras-team/keras-contrib.git
 python -m nltk.downloader punkt
 ```
@@ -55,6 +56,8 @@ We don't care your programming skills, anyone can improve Malaya.
 ## Disclaimer
 
 Most of the data gathered using crawlers crawled through targeted malaysia websites. I am not aware of any data protection.
+
+There is no pip package for Malaya yet, waiting for stable version.
 
 ## References
 
