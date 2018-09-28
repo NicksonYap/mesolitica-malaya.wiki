@@ -4,11 +4,13 @@ We are trying to deliver as best as we can for the developers.
 
 - [x] Deep learning models for Entities recognition
 
+- [x] Deep learning models for Stemming
+
+- [x] Cross-validate on our training models
+
 - [ ] Deep learning models for Topic Modelling
 
 - [ ] Deep learning models for Summarization
-
-- [x] Cross-validate on our training models
 
 - [ ] Add government and opposition analysis
 
