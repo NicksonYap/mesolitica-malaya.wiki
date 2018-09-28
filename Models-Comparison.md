@@ -10,6 +10,8 @@
 
 <a href="#word2vec">Word2Vec</a>
 
+**_Validation data may not really represented the real world accuracy._**
+
 ## <a name="entities_recognition" href="#entities_recognition">#</a> Entities Recognition
 
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
@@ -442,18 +444,19 @@ avg / total       1.00      1.00      1.00    299520
 Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
-    <img src="http://huseinhouse.com/img/sentiment-analysis.png" width="60%" />
+    <img src="http://huseinhouse.com/img/sentiment-comparison.png" width="60%" />
 </p>
 
 <details><summary>multinomial</summary>
 
 ```text
+
              precision    recall  f1-score   support
 
-   negative       0.96      0.61      0.75       257
-   positive       0.83      0.99      0.90       480
+   negative       0.77      0.60      0.67      1347
+   positive       0.70      0.84      0.77      1509
 
-avg / total       0.87      0.86      0.85       737
+avg / total       0.73      0.73      0.72      2856
 
 
 ```
@@ -463,12 +466,88 @@ avg / total       0.87      0.86      0.85       737
 
 ```text
 
+
              precision    recall  f1-score   support
 
-   negative       0.72      0.09      0.16       296
-   positive       0.61      0.98      0.75       441
+   negative       0.70      0.64      0.67      1332
+   positive       0.71      0.76      0.73      1524
 
-avg / total       0.66      0.62      0.51       737
+avg / total       0.71      0.71      0.70      2856
+
+
+```
+</details>
+
+<details><summary>Bahdanau</summary>
+
+```text
+
+             precision    recall  f1-score   support
+
+   negative       0.63      0.63      0.63      1320
+   positive       0.68      0.68      0.68      1536
+
+avg / total       0.66      0.66      0.66      2856
+
+```
+</details>
+
+<details><summary>Bidirectional</summary>
+
+```text
+
+             precision    recall  f1-score   support
+
+   negative       0.68      0.64      0.66      1350
+   positive       0.69      0.74      0.71      1506
+
+avg / total       0.69      0.69      0.69      2856
+
+
+```
+</details>
+
+<details><summary>Luong</summary>
+
+```text
+
+             precision    recall  f1-score   support
+
+   negative       0.61      0.64      0.63      1351
+   positive       0.66      0.63      0.65      1505
+
+avg / total       0.64      0.64      0.64      2856
+
+
+```
+</details>
+
+<details><summary>Hierarchical</summary>
+
+```text
+
+             precision    recall  f1-score   support
+
+   negative       0.65      0.69      0.67      1289
+   positive       0.73      0.70      0.71      1567
+
+avg / total       0.70      0.69      0.69      2856
+
+
+```
+</details>
+
+<details><summary>Fast-text</summary>
+
+```text
+
+             precision    recall  f1-score   support
+
+   negative       0.70      0.68      0.69      1342
+   positive       0.72      0.74      0.73      1514
+
+avg / total       0.71      0.71      0.71      2856
+
 
 
 ```
