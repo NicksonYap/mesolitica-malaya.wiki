@@ -53,7 +53,7 @@
 
 * Regex based
 * [Sastrawi](https://github.com/har07/PySastrawi)
-* Deep learning model
+* Seq-to-Seq LSTM Beam Decoder Deep learning model
 
 #### 9. Summarization
 
