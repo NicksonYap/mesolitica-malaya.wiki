@@ -6,6 +6,8 @@
 * Word Sequence CRF Bidirectional
 * Concat Word and Char CRF Bidirectional
 
+**_I strongly suggest to use Entities Recognition and POS Recognition. This model pretty much deprecated._**
+
 <a name="describe_entities" href="#describe_entities">#</a> malaya.<b>describe_entities</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/__init__.py "Source")
 
 Will describe entities supported.
