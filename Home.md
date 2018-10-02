@@ -26,10 +26,10 @@ If you want to use GPU,
 pip3 install tensorflow-gpu==1.5
 ```
 
-#### 2. Clone and install
+#### 2. PIP install
 
 ```bash
-git clone https://github.com/DevconX/Malaya && cd Malaya && pip3 install .
+pip3 install malaya
 ```
 
 ## How-to-start
