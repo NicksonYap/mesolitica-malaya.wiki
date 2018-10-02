@@ -8,28 +8,28 @@ You can check [example/](../tree/master/example) directory for a quick start.
 
 #### 1. Install dependencies
 ```bash
-pip install scikit-learn==0.19.1 requests fuzzywuzzy tqdm
-pip nltk unidecode numpy scipy python-levenshtein pandas xgboost==0.80
-pip install install keras==2.2.2
-pip install PySastrawi
-pip install git+https://www.github.com/keras-team/keras-contrib.git
-python -m nltk.downloader punkt
+pip3 install scikit-learn==0.19.1 requests fuzzywuzzy tqdm
+pip3 nltk unidecode numpy scipy python-levenshtein pandas xgboost==0.80
+pip3 install install keras==2.2.2
+pip3 install PySastrawi
+pip3 install git+https://www.github.com/keras-team/keras-contrib.git
+python3 -m nltk.downloader punkt
 ```
 
 If you want to use CPU,
 ```bash
-pip install tensorflow==1.5
+pip3 install tensorflow==1.5
 ```
 
 If you want to use GPU,
 ```bash
-pip install tensorflow-gpu==1.5
+pip3 install tensorflow-gpu==1.5
 ```
 
 #### 2. Clone and install
 
 ```bash
-git clone https://github.com/DevconX/Malaya && cd Malaya && python setup.py install
+git clone https://github.com/DevconX/Malaya && cd Malaya && pip3 install .
 ```
 
 ## How-to-start
