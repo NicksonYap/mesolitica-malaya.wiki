@@ -37,6 +37,7 @@ pip3 install malaya
 Easy, simply import on top of your code,
 ```python
 import malaya
+malaya.version
 ```
 
 ## Supported environment
@@ -56,8 +57,6 @@ We don't care your programming skills, anyone can improve Malaya.
 ## Disclaimer
 
 Most of the data gathered using crawlers crawled through targeted malaysia websites. I am not aware of any data protection.
-
-There is no pip package for Malaya yet, waiting for stable version.
 
 ## References
 
