@@ -4,6 +4,8 @@
 * RNN LSTM Deep learning, concatenate characters and texts embedding wise
 * RNN LSTM Deep learning, concatenate characters and texts embedding wise with Attention layers
 
+**_I strongly suggest to use Entities Recognition and POS Recognition. This model pretty much deprecated._**
+
 <a name="get_available_pos_entities_models" href="#get_available_pos_entities_models">#</a> malaya.<b>get_available_pos_entities_models</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/pos_entities.py "Source")
 
 Supported model,
