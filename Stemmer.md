@@ -22,9 +22,9 @@ sentence, a string.
 
 <a name="deep_stemmer" href="#deep_stemmer">#</a> malaya.<b>deep_stemmer</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/stemmer.py "Source")
 
-Loads a [pre-trained deep learning stemmer model](https://github.com/DevconX/Malaya/tree/master/session/stemmer) and returns [Deep_Stemmer](#Deep_Stemmer) object.
+Loads a [pre-trained deep learning stemmer model](https://github.com/DevconX/Malaya/tree/master/session/stemmer) and returns [DEEP_STEMMER](#Deep_Stemmer) object.
 
-<a name="Deep_Stemmer" href="#Deep_Stemmer">#</a> malaya.<b>Deep_Stemmer</b>(<i>x</i>, <i>logits</i>, <i>sess</i>, <i>dicts</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/stemmer.py "Source")
+<a name="Deep_Stemmer" href="#Deep_Stemmer">#</a> malaya.<b>DEEP_STEMMER</b>(<i>x</i>, <i>logits</i>, <i>sess</i>, <i>dicts</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/stemmer.py "Source")
 
 An implementation class for stemmer deep learning model. Has 1 method supported.
 
