@@ -8,6 +8,8 @@
 
 <a href="#seq2seq">Sequence-to-Sequence Model</a>
 
+<a href="#stack_rnn">Stack LSTM + GRU + Conv Deep learning model</a>
+
 ## <a name="bidirectional_rnn" href="#bidirectional_rnn">#</a> Bidirectional RNN
 
 ![alt text](http://huseinhouse.com/img/bidirectional.svg)
@@ -55,3 +57,9 @@ We use CRF for our Entities and POS recognition.
 We use sequence-to-sequence model for our Stemmer model.
 
 Basically it combined 2 recurrent neural network, left one called `encoder`, right one called `decoder`. Encoder had to change our input into `thought vector` that compressed information for `decoder` to learn to predict correct sequences.
+
+## <a name="stack_rnn" href="#stack_rnn">#</a> Stack LSTM + GRU + Conv Deep learning model
+
+![alt text](http://huseinhouse.com/img/stack-model.png)
+
+We use Stack model for our one of sentiment and toxicity analysis models, simply can call it by `malaya.deep_sentiment('stack')`, `malaya.deep_toxic()`.
