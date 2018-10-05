@@ -14,7 +14,9 @@
 #### 3. Normalizer
 
 * Basic rules
-* Adaptive rules with corpus
+* Fuzzy Normalizer
+* Spell Normalizer
+* Seq-to-Seq LSTM Beam Decoder Deep learning model
 
 #### 4. Num2Word
 
@@ -44,33 +46,42 @@
 * RNN LSTM Deep learning model with Luong attention
 * RNN LSTM Deep learning model with Hierarchy attention
 * RNN LSTM Deep learning model (Bidirectional)
+* Stack LSTM + GRU + Conv Deep learning model
 * Fast-text Deep learning model
 * Pre-trained Multinomial model
 * Pre-trained Extreme Gradient model
 * Self-train Multinomial model
 
-#### 8. Stemmer
+#### 8. Spell Correction
+
+#### 9. Stemmer
 
 * Regex based
 * [Sastrawi](https://github.com/har07/PySastrawi)
 * Seq-to-Seq LSTM Beam Decoder Deep learning model
 
-#### 9. Summarization
+#### 10. Summarization
 
 * Latent Semantic Analysis decomposition based
 * Non-negative Matrix Feature decomposition based
 * Latent Dirichlet Allocation decomposition based
 
-#### 10. Topic Modelling
+#### 11. Topic Modelling
 
 * Latent Semantic Analysis decomposition based
 * Non-negative Matrix Feature decomposition based
 * Latent Dirichlet Allocation decomposition based
 
-#### 11. Topics and Influencers analysis
+#### 12. Topics and Influencers analysis
 
 * Rules-based
 
-#### 12. Word2Vec
+#### 13. Toxicity Analysis
+
+* Multinomial models
+* Logistic regression models
+* Stack LSTM + GRU + Conv Deep learning model
+
+#### 14. Word2Vec
 
 * Pre-trained with size 32, 64, 128, 256, 512 embedding size on local bahasa news
