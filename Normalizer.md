@@ -24,6 +24,8 @@ corpus, list of strings.
 
 This function will returns [FUZZY_NORMALIZE](#FUZZY_NORMALIZE) object.
 
+Usually this function fed with output from [malaya.load_malay_dictionary()](#load_malay_dictionary)
+
 <a name="spell_normalizer" href="#spell_normalizer">#</a> malaya.<b>spell_normalizer</b>(<i>corpus</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/normalizer.py "Source")
 
 ```text
