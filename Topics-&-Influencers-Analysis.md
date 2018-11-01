@@ -1,4 +1,4 @@
-Right now for topics and influencers analysis, Malaya is using Rules-based based on corpus inside [malaya/rules-based/](https://github.com/DevconX/Malaya/tree/master/malaya/rules-based).
+Right now for topics and influencers analysis for _**politics domain**_, Malaya is using Rules-based based on corpus inside [malaya/rules-based/](https://github.com/DevconX/Malaya/tree/master/malaya/rules-based).
 
 We will keep improving [malaya/rules-based/](https://github.com/DevconX/Malaya/tree/master/malaya/rules-based).
 
