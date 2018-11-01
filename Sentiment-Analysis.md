@@ -12,15 +12,15 @@
 
 <a name="pretrained_bayes_sentiment" href="#pretrained_bayes_sentiment">#</a> malaya.<b>pretrained_bayes_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
 
-Loads a [pre-trained multinomial model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-bayes-sentiment.ipynb) and returns [USER_BAYES](#user_bayes) object.
+Loads a [pre-trained multinomial model](https://github.com/DevconX/Malaya/tree/master/session/sentiment) and returns [USER_BAYES](#user_bayes) object.
 
 <a name="pretrained_xgb_sentiment" href="#pretrained_xgb_sentiment">#</a> malaya.<b>pretrained_xgb_sentiment</b>() [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
 
-Loads a [pre-trained XGB model](https://github.com/DevconX/Malaya/blob/master/sentiment/train-xgb-sentiment.ipynb) and returns [USER_XGB](#user_xgb) object.
+Loads a [pre-trained XGB model](https://github.com/DevconX/Malaya/tree/master/session/sentiment) and returns [USER_XGB](#user_xgb) object.
 
 <a name="deep_sentiment" href="#deep_sentiment">#</a> malaya.<b>deep_sentiment</b>(<i>model='bahdanau'</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/sentiment.py "Source")
 
-Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/blob/master/sentiment/) and returns [deep_sentiment](#deep_sentiment_object) object.
+Loads a [pre-trained Deep Learning model](https://github.com/DevconX/Malaya/tree/master/session/sentiment) and returns [deep_sentiment](#deep_sentiment_object) object.
 
 Supported model,
 ```python
