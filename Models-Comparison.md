@@ -8,6 +8,8 @@
 
 <a href="#sentiment_analysis">Sentiment Analysis</a>
 
+<a href="#toxicity_analysis">Toxicity Analysis</a>
+
 <a href="#word2vec">Word2Vec</a>
 
 **_Validation data may not really represented the real world accuracy._**
@@ -550,6 +552,46 @@ avg / total       0.71      0.71      0.71      2856
 
 
 
+```
+</details>
+
+## <a name="toxicity_analysis" href="#toxicity_analysis">#</a> Toxicity Analysis
+
+Lower is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
+
+<p align="left">
+    <img src="http://huseinhouse.com/img/toxicity.png" width="60%" />
+</p>
+
+<details><summary>logistics regression</summary>
+
+```text
+             precision    recall  f1-score   support
+
+          0       0.81      0.52      0.63       805
+          1       0.44      0.35      0.39        88
+          2       0.76      0.49      0.59       460
+          3       0.00      0.00      0.00        32
+          4       0.68      0.47      0.56       420
+          5       0.15      0.09      0.11        68
+
+avg / total       0.71      0.47      0.56      1873
+```
+</details>
+
+<details><summary>fast-text</summary>
+
+```text
+             precision    recall  f1-score   support
+
+          0       0.78      0.63      0.69       817
+          1       0.58      0.19      0.28        81
+          2       0.79      0.61      0.69       427
+          3       0.00      0.00      0.00        30
+          4       0.72      0.50      0.59       398
+          5       0.00      0.00      0.00        80
+
+avg / total       0.71      0.54      0.61      1833
 ```
 </details>
 
