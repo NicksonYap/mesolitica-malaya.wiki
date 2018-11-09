@@ -17,7 +17,7 @@ You can check in [/dataset](https://github.com/DevconX/Malaya/tree/master/datase
 
 Please at least email us first before distributing these data. Remember all these hard workings we want to give it for free.
 
-What do you see just the data, but we exactly does not know how much we spent our cost to public it.
+What do you see just the data, but nobody can see how much we spent our cost to public it.
 
 <p align="left">
     <img src="https://cdn.uploadvr.com/wp-content/uploads/bfi_thumb/gaming-iceburg1-mv5fkn366jscl92vy5mx6kyxh3a8t0x7bool75dz44.jpg" width="40%" />
