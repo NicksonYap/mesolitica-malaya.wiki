@@ -66,3 +66,16 @@ end, an integer, an end row index for the vector.
 this method will return a numpy array size of [X,2]
 '''
 ```
+
+Vector calculator, Implemented calculator parser for word2vec,
+```python
+def calculator(equation, num_closest=5, metric='cosine', return_similarity=True)
+
+'''
+equation, a string. Eg, 'mahathir + najib'
+num_closest, an integer, will return close-N words.
+metric, supported {'cityblock', 'cosine', 'euclidean', 'l1', 'l2', 'manhattan'}
+return_similarity, a boolean. If True, this method will return list of [word, probability of similarity]
+else, this method will return list of words
+'''
+```
