@@ -67,7 +67,7 @@ this method will return a numpy array size of [X,2]
 '''
 ```
 
-Vector calculator, Implemented calculator parser for word2vec,
+Vector calculator, Implemented calculator parser for word2vec
 ```python
 def calculator(equation, num_closest=5, metric='cosine', return_similarity=True)
 
