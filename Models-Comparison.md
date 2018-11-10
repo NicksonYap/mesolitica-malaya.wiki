@@ -557,7 +557,7 @@ avg / total       0.71      0.71      0.71      2856
 
 ## <a name="toxicity_analysis" href="#toxicity_analysis">#</a> Toxicity Analysis
 
-Lower is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
+Higher is better. The accuracy tested on 20% of the dataset. 80% of it to train, 20% of it to test.
 
 <p align="left">
     <img src="http://huseinhouse.com/img/toxicity.png" width="60%" />
