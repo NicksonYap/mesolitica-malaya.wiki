@@ -10,5 +10,3 @@ rm -rf htmlcov && pytest --cov=malaya/ tests/ --cov-report term --cov-report htm
 After that coverage reports will be generated inside [htmlcov](../tree/master/htmlcov), you can simply open [htmlcov/index.html](../blob/master/htmlcov/index.html)
 
 Or if you just want to check the coverage, simply open [htmlcov/index.html](../blob/master/htmlcov/index.html)
-
-![Coverage Status-98](https://s3.amazonaws.com/assets.coveralls.io/badges/coveralls_98.svg)
