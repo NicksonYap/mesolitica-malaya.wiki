@@ -8,7 +8,7 @@ We are trying to deliver as best as we can for the developers.
 
 - [x] Cross-validate on our training models
 
-- [ ] Deep learning models for Summarization
+- [x] Deep learning models for Summarization
 
 - [ ] Add Political landscape analysis
 
