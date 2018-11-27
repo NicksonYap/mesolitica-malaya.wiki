@@ -75,7 +75,7 @@
 
 #### 12. Topics and Influencers analysis
 
-* Fuzzylogic rules-based
+* Leveshtein rules-based
 * TF-IDF string matching
 * skip-thought vector string matching
 
