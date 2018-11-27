@@ -36,6 +36,8 @@ Malaya depends on scikit-learn 0.19.1, any upper versions not recommended.
 
 We also trying to expand Malaya team, we are open for any contribution or donation!
 
+[Mesolitica](https://www.facebook.com/mesolitica/) built to support Malaya development.
+
 We don't care your programming skills, anyone can improve Malaya.
 
 ## Disclaimer
