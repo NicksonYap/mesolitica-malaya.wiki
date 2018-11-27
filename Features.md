@@ -65,6 +65,7 @@
 * Latent Semantic Analysis decomposition based
 * Non-negative Matrix Feature decomposition based
 * Latent Dirichlet Allocation decomposition based
+* Skip-thought vector based
 
 #### 11. Topic Modelling
 
@@ -74,7 +75,9 @@
 
 #### 12. Topics and Influencers analysis
 
-* Rules-based
+* Fuzzylogic rules-based
+* TF-IDF string matching
+* skip-thought vector string matching
 
 #### 13. Toxicity Analysis
 
