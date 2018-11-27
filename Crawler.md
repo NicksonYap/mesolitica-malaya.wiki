@@ -32,15 +32,16 @@ python3 crawl/main.py --help
 ```
 
 ```text
-usage: main.py [-h] -i ISSUE -s START -e END -l LIMIT [-p SLEEP]
+usage: main.py [-h] -i ISSUE -s START -e END -l LIMIT [-p SLEEP] [-m MALAYA]
 
 optional arguments:
-  -h, --help              show this help message and exit
-  -i ISSUE, --issue ISSUE issue to search
-  -s START, --start START year start to crawl
-  -e END, --end END       year end to crawl
-  -l LIMIT, --limit LIMIT limit of articles to crawl
-  -p SLEEP, --sleep SLEEP seconds to sleep for every 10 articles
+  -h, --help                  show this help message and exit
+  -i ISSUE, --issue ISSUE     issue to search
+  -s START, --start START     year start to crawl
+  -e END, --end END           year end to crawl
+  -l LIMIT, --limit LIMIT     limit of articles to crawl
+  -p SLEEP, --sleep SLEEP     seconds to sleep for every 10 articles
+  -m MALAYA, --malaya MALAYA  boolean to use Malaya
 ```
 
 ## How-to-start
