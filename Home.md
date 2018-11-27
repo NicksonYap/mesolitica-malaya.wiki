@@ -6,30 +6,14 @@ You can check [example/](../tree/master/example) directory for a quick start.
 
 ## Installation
 
-#### 1. Install dependencies
+For CPU version,
 ```bash
-pip3 install scikit-learn==0.19.1 requests fuzzywuzzy tqdm
-pip3 nltk unidecode numpy scipy python-levenshtein pandas xgboost==0.80
-pip3 install keras==2.2.2
-pip3 install PySastrawi
-pip3 install git+https://www.github.com/keras-team/keras-contrib.git
-python3 -m nltk.downloader punkt
+pip install malaya
 ```
 
-If you want to use CPU,
+For GPU version,
 ```bash
-pip3 install tensorflow==1.5
-```
-
-If you want to use GPU,
-```bash
-pip3 install tensorflow-gpu==1.5
-```
-
-#### 2. PIP install
-
-```bash
-pip3 install malaya
+pip install malaya-gpu
 ```
 
 ## How-to-start
