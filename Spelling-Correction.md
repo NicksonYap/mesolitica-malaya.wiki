@@ -6,7 +6,7 @@ corpus, list of strings.
 
 This function will returns [SPELL](#SPELL) object.
 
-Usually this function fed with output from [malaya.load_malay_dictionary()](#load_malay_dictionary)
+Usually this function fed with output from [malaya.load_malay_dictionary()](https://github.com/DevconX/Malaya/blob/master/malaya/normalizer.py#L230)
 
 <a name="SPELL" href="#SPELL">#</a> malaya.<b>SPELL</b>(<i>corpus</i>) [<>](https://github.com/DevconX/Malaya/blob/master/malaya/spell.py "Source")
 
