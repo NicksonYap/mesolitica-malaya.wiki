@@ -42,4 +42,4 @@ We don't care your programming skills, anyone can improve Malaya.
 
 ## Disclaimer
 
-Most of the data gathered using crawlers crawled through targeted malaysia websites. I am not aware of any data protection.
+Most of the data gathered using crawlers crawled through targeted malaysia websites. Malaya not aware of any data protection.
