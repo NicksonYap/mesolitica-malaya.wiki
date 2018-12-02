@@ -19,7 +19,7 @@ def correct(string, first_char = True, debug = True)
 '''
 string, a string.
 this method will return result (string).
-first_char, boolean, if True, bag-of-words selected only based on first characters.
+first_char, boolean, if True, bag-of-words selected only based on first character.
 debug, boolean, if True, will print every score of selected words.
 '''
 ```
