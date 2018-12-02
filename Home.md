@@ -30,7 +30,7 @@ Malaya trained on Python 3.6, supposedly able to support Python 3.X but below th
 
 Deep learning Malaya trained on CUDA 8.0 and Tensorflow 1.5, supposedly any new version of CUDA and Tensorflow able to support Tensorflow 1.5 features.
 
-Malaya depends on scikit-learn 0.19.1, any upper versions not recommended.
+Malaya depends on scikit-learn 0.19.1, any upper versions not recommended, stated by sklearn itself.
 
 ## Contribution
 
@@ -43,9 +43,3 @@ We don't care your programming skills, anyone can improve Malaya.
 ## Disclaimer
 
 Most of the data gathered using crawlers crawled through targeted malaysia websites. I am not aware of any data protection.
-
-## References
-
-1. Banko, M., Cafarella, M.J., Soderland, S., Broadhead, M. and Etzioni, O., 2007, January. Open Information Extraction from the Web. In IJCAI (Vol. 7, pp. 2670-2676).
-2. Angeli, G., Premkumar, M.J. and Manning, C.D., 2015, July. Leveraging linguistic structure for open domain information extraction. In Proceedings of the 53rd Annual Meeting of the Association for Computational Linguistics (ACL 2015).
-3. Suhartono, D., 2014. Lemmatization Technique in Bahasa: Indonesian. Journal of Software, 9(5), p.1203.
