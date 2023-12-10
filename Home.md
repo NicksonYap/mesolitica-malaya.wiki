@@ -1,1 +1,1 @@
-Malaya (Ma-la-ya) is a Python library for Bahasa Malaysia Natural Language Processing. https://malaya.readthedocs.io/
+Malaya is a Natural-Language-Toolkit library for bahasa Malaysia, powered by PyTorch.
