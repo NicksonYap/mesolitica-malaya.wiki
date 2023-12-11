@@ -33,6 +33,8 @@ Total 349GB JSONL equivalent to 90 Billion tokens using custom tokenizer.
 
 You can check the list of websites we gathered at https://github.com/users/huseinzol05/projects/1. Each dataset already included the notebooks how to reproduce to collect the dataset.
 
+Lowyat, c.cari.com.my, b.cari.com.my, carigold, news, everything in there.
+
 #### Extra dedup text dataset
 
 1. https://huggingface.co/datasets/syafie-nzm/crawl-jurnaldbp/resolve/main/jurnaldbp.jsonl
