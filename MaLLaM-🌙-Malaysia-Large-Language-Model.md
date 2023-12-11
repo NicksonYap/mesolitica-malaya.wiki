@@ -230,7 +230,7 @@ We explained further more about our battle tested and pain points (eventually ab
 3. 5B, https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral#5b-4096-context-length
 - 40 workers, equal to 40 GPUs.
 
-All use the same hyperparameters,
+All use the same configs,
 
 - We use 1e-4 learning rate, with 2000 warmup steps.
 - WarmupDecayLR scheduler from DeepSpeed, https://deepspeed.readthedocs.io/en/latest/schedulers.html#warmupdecaylr
