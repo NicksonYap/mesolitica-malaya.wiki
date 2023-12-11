@@ -26,6 +26,8 @@ We use 4 datasets,
 3. Filtered StarCoder dataset.
 4. Instruction dataset.
 
+Total 349GB JSONL equivalent to 90 Billion tokens using custom tokenizer.
+
 #### Text dedup dataset
 
 You can check the list of websites we gathered at https://github.com/users/huseinzol05/projects/1. Each dataset already included the notebooks how to reproduce to collect the dataset.
@@ -169,7 +171,7 @@ print(mallam, llama2, mistral)
 (26157664, 60391551, 60823929)
 ```
 
-We only to reduce up to 43% of token size if compared to Llama2 and Mistral tokenizers, notebook at https://github.com/malaysia-ai/dedup-text-dataset/blob/main/compare-tokens.ipynb
+We able to reduce up to 43% of token size if compared to Llama2 and Mistral tokenizers, notebook at https://github.com/malaysia-ai/dedup-text-dataset/blob/main/compare-tokens.ipynb
 
 ## Tokenizing dataset
 
