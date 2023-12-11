@@ -204,7 +204,7 @@ SLAVE= python slave.py
 SLAVE= python slave.py
 ```
 
-Each slaves must run manually the training scripts, and yes, we can run the script during pods startup, but not really practical. So we use Ray! As long the workers connected to the master, you just run the script that connected to master, and done.
+Each slaves must run manually the training script, and yes, we can run the script during pods startup, but not really practical. So we use Ray! As long the workers connected to the master, you just run the script that connected to master, and done.
 
 #### Why Kubernetes?
 
