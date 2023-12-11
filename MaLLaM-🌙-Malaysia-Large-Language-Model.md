@@ -193,7 +193,7 @@ Total, 90B tokens, we uploaded the dataset at https://huggingface.co/datasets/ma
 
 We use 10 nodes of 8x A100 GPUs, https://azureprice.net/vm/Standard_ND96amsr_A100_v4,
 - means we have 10 x 8, physical 80 GPUs, and GPUs in each node connected using NVLINK 2.0, but nodes connected each other using NCCL inside torch distributed.
-- means we have 10 x 8 x 80GB, 8000GB VRAM.
+- means we have 10 x 8 x 80GB, 6400GB VRAM.
 
 ### Multinodes training
 
