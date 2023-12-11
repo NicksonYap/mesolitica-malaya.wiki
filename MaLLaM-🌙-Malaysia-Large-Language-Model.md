@@ -236,6 +236,8 @@ All use the same hyperparameters,
 - We use AdamW 0.1 decay rate.
 - DeepSpeed Zero3.
 - Batch size of 24.
+- 4096 context length.
+- Mistral architecture.
 
 You can check it at https://github.com/mesolitica/malaya/blob/5.1/pretrained-model/mistral/train.py#L347
 
