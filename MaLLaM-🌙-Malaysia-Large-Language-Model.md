@@ -260,6 +260,16 @@ This usually happened for bigger models that trained on smaller batch size. Bigg
 1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some of the dataset.
 2. Reduced learning rate temporarily and revert old checkpoints, after stable enough, revert back to old learning rate.
 
+## Benchmarking
+
+After done 1 epoch, we benchmarked on Tatabahasa dataset,
+
+<img width="1050" alt="Screenshot 2023-12-11 at 11 21 14 AM" src="https://github.com/mesolitica/malaya/assets/19810909/078a7149-c4f0-4aa2-8f11-da6486875c96">
+
+With only 90B tokens and 80 GPUs only, MaLLaM 🌙 able to beat bigger models.
+
+Our Malay LLM benchmark leaderboard at https://huggingface.co/spaces/mesolitica/malay-llm-leaderboard
+
 ## Total cost
 
 <img width="889" alt="Screenshot 2023-12-11 at 11 09 58 AM" src="https://github.com/mesolitica/malaya/assets/19810909/8aa4ddb9-ecc8-4c41-8957-5be1b8b01682">
