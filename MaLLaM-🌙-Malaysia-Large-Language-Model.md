@@ -209,7 +209,7 @@ Each slaves must run manually the training script, and yes, we can run the scrip
 
 #### Why Kubernetes?
 
-1. Because we use spot instances to reduce the cost up to 60%! Kubernetes has capability to autoscale to necessary node sizes if any instances died.
+1. Because we use spot instances to reduce the cost up to 60%! cloud Kubernetes has capability to autoscale to necessary node sizes if any instances died.
 2. Attaching ReadWriteMany is easier in Kubernetes, we want to share the same directory to save and load checkpoints for each workers.
 3. Internal Kubernetes DNS, we can connect Ray cluster simply use Kubernetes Service.
 
