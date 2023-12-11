@@ -179,6 +179,8 @@ We use 10 nodes of 8x A100 GPUs, https://azureprice.net/vm/Standard_ND96amsr_A10
 
 ### Multinodes training
 
+#### Why Ray?
+
 We use Ray Cluster to train multinodes style, why Ray? If you used to standard torch distributed script,
 
 ```bash
@@ -188,3 +190,17 @@ SLAVE= python slave.py
 ```
 
 Each slaves must run manually the training scripts, and yes, we can run the script during pods startup, but not really practical. So we use Ray! As long the workers connected to the master, you just run the script that connected to master, and done.
+
+#### Why Kubernetes?
+
+1. Because we use spot instances to reduce the cost up to 60%! Kubernetes has capability to autoscale to necessary node sizes if any instances died.
+2. Attaching ReadWriteMany is easier in Kubernetes, we want to share the same directory to save and load checkpoints for each workers.
+3. Internal Kubernetes DNS, we can connect Ray cluster simply use Kubernetes Service.
+
+#### Where is the battle tested Ray cluster?
+
+We explained further more about our battle tested and pain points (eventually able to solved it) at https://github.com/malaysia-ai/jupyter-gpu/tree/main/ray,
+
+1. We able to use DeepSpeed3 for each workers, this able to train larger models if we have more GPUs.
+2. Use 100% HuggingFace Trainer API with our own forked.
+3. Auto recovery corrupted checkpoints.
