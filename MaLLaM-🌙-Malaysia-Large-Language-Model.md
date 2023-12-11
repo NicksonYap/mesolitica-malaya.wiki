@@ -1,4 +1,4 @@
-# MaLLaM 🌙 (Malaysia Large Language Model), Malaysian Foundation Model
+MaLLaM 🌙 (Malaysia Large Language Model), Malaysian Foundation Model
 
 We released 3 different sizes,
 
