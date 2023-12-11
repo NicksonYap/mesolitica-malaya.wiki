@@ -20,11 +20,12 @@ The main idea of this scraping to prepare hyperlocalization for future LLM devel
 
 ### How big is the dataset?
 
-We use 4 datasets,
+We use 5 datasets,
 1. Dedup text dataset.
 2. Extra dedup text dataset (last minute research papers dataset).
 3. Filtered StarCoder dataset.
 4. Instruction dataset.
+5. Madlad-400 MS dataset, https://huggingface.co/datasets/allenai/MADLAD-400
 
 Total 349GB JSONL equivalent to 90 Billion tokens using custom tokenizer.
 
