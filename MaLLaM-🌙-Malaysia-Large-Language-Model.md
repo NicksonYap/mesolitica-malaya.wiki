@@ -217,3 +217,44 @@ We explained further more about our battle tested and pain points (eventually ab
 1. We able to use DeepSpeed3 for each workers, this able to train larger models if we have more GPUs.
 2. Use 100% HuggingFace Trainer API with our own forked.
 3. Auto recovery corrupted checkpoints.
+
+## Training scripts and sessions
+
+1. 1.1B, https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral#11b-4096-context-length
+- 20 workers, equal to 20 GPUs.
+2. 3B, https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral#3b-4096-context-length
+- 20 workers, equal to 20 GPUs.
+3. 5B, https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral#5b-4096-context-length
+- 40 workers, equal to 40 GPUs.
+
+All use the same hyperparameters,
+
+- We use 1e-4 learning rate, with 2000 warmup steps.
+- WarmupDecayLR scheduler from DeepSpeed, https://deepspeed.readthedocs.io/en/latest/schedulers.html#warmupdecaylr
+- We use AdamW 0.1 decay rate.
+- DeepSpeed Zero3.
+- Batch size of 24.
+
+You can check it at https://github.com/mesolitica/malaya/blob/5.1/pretrained-model/mistral/train.py#L347
+
+### WanDB
+
+1. 1.1B, https://wandb.ai/mesolitica/pretrain-mistral-1.1b?workspace=user-husein-mesolitica
+2. 3B, https://wandb.ai/mesolitica/pretrain-mistral-3b?workspace=user-husein-mesolitica
+3. 5B, https://wandb.ai/mesolitica/pretrain-mistral-5b?workspace=user-husein-mesolitica
+
+We created a WanDB report at https://wandb.ai/mesolitica/pretrain-mistral-3b/reports/Pretrain-Larger-Malaysian-Mistral--Vmlldzo2MDkyOTgz
+
+<img width="1395" alt="Screenshot 2023-12-11 at 10 59 20 AM" src="https://github.com/mesolitica/malaya/assets/19810909/cd66908e-829e-4207-9595-5c9991f4147f">
+
+### Training hiccup
+
+This only happened to 5B model, if you look at the graph,
+
+<img width="1382" alt="Screenshot 2023-12-11 at 11 00 29 AM" src="https://github.com/mesolitica/malaya/assets/19810909/18b04366-1b1b-46b0-a3ab-c8d4a23bf5bc">
+
+This usually happened in bigger models that trained on smaller batch size. Bigger models learned faster, if your batch size is not big enough, when it found a different kind of data sampling, this can caused loss spiked, and slow to recover back. To solved this problem,
+
+1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some dataset.
+2. Reduced learning rate temporarily and revert old checkpoints, after stable enough, revert back to old learning rate.
+
