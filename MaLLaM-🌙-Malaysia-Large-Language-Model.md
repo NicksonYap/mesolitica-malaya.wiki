@@ -110,7 +110,7 @@ Consist of translated instruction dataset, synthetic instruction dataset and cra
 
 After we gathered all the dataset we deduped and do simple postprocessing,
 
-1. Deduped removed at least 95% similar.
+1. Deduped at 95% similar.
 2. Capped `\n`, `\r` to max 6 consecutive only.
 3. Remove any related HTML error texts.
 
@@ -170,6 +170,19 @@ print(mallam, llama2, mistral)
 ```
 
 We only to reduce up to 43% of token size if compared to Llama2 and Mistral tokenizers, notebook at https://github.com/malaysia-ai/dedup-text-dataset/blob/main/compare-tokens.ipynb
+
+## Tokenizing dataset
+
+As we mentioned, accumulated text size is 349GB JSONL equivalent to 90B tokens, to tokenize huge text file is not easy, we explained further more about tokenizing process and pain points (eventually able to solved it) at https://github.com/malaysia-ai/dedup-text-dataset/tree/main/pretrain-llm
+
+Total tokens,
+1. [prepare-dedup-text-dataset-4096.ipynb](https://github.com/malaysia-ai/dedup-text-dataset/blob/main/pretrain-llm/prepare-dedup-text-dataset-4096.ipynb), 31702310912
+2. [prepare-starcoder-4096.ipynb](https://github.com/malaysia-ai/dedup-text-dataset/blob/main/pretrain-llm/prepare-starcoder-4096.ipynb), 40981254144
+3. [prepare-madlad-400-4096.ipynb](https://github.com/malaysia-ai/dedup-text-dataset/blob/main/pretrain-llm/prepare-madlad-400-4096.ipynb), 14983720960
+4. [prepare-instructions.ipynb](https://github.com/malaysia-ai/dedup-text-dataset/blob/main/pretrain-llm/prepare-instructions.ipynb), 1577877504
+5. [prepare-extra.ipynb](https://github.com/malaysia-ai/dedup-text-dataset/blob/main/pretrain-llm/prepare-extra.ipynb), 1140461568
+
+Total, 90B tokens, we uploaded the dataset at https://huggingface.co/datasets/malaysia-ai/mosaic-combine-all, so you can use it directly with https://docs.mosaicml.com/projects/streaming/en/latest/index.html
 
 ## GPU Infrastructure
 
