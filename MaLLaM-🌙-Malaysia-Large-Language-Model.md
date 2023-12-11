@@ -257,6 +257,12 @@ This only happened to 5B model, if you look at the graph,
 
 This usually happened in bigger models that trained on smaller batch size. Bigger models learned faster, if your batch size is not big enough, when it found a different kind of data sampling, this can caused loss spiked, and slow to recover back. To solved this problem,
 
-1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some dataset.
+1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some of the dataset.
 2. Reduced learning rate temporarily and revert old checkpoints, after stable enough, revert back to old learning rate.
+
+## Total cost
+
+<img width="889" alt="Screenshot 2023-12-11 at 11 09 58 AM" src="https://github.com/mesolitica/malaya/assets/19810909/8aa4ddb9-ecc8-4c41-8957-5be1b8b01682">
+
+Because we use spot instances, total is 17k USD to train 3 different model sizes, 24/7 for 10 days.
 
