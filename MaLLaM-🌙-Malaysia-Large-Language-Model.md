@@ -265,13 +265,15 @@ This usually happened for bigger models that trained on smaller batch size. Bigg
 1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some of the dataset.
 2. Reduced learning rate temporarily and revert old checkpoints, after stable enough, revert back to old learning rate.
 
-### GPU failure
+### GPUs failures
 
 We hit 3 times GPUs failures,
 
 ```
 RuntimeError: ProcessGroupNCCL is only supported with GPUs, no GPUs found!
 ```
+
+And if you try to `nvidia-smi` in Ray and `nvidia-device-plugin-daemonset` pods, it just stuck.
 
 This can be 2 issues,
 
