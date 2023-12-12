@@ -223,6 +223,26 @@ We explained further more about our battle tested and pain points (eventually ab
 2. Use 100% HuggingFace Trainer API with our own forked.
 3. Auto recovery corrupted checkpoints.
 
+#### How about the cluster deployments?
+
+We created a Kubernetes node group with 10 count of https://azureprice.net/vm/Standard_ND96amsr_A100_v4, and deployed 2 Ray clusters.
+
+1. First cluster,
+
+- 1 master, 4 workers, each got 8x GPUs, 5 x 8 = 40 GPUs.
+- Specially to train 5B parameters.
+- master YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/master-stateful-us-west2.yaml
+- workers YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/worker-stateful-us-west2.yaml
+
+2. Second cluster,
+
+- 1 master, 4 workers, each got 8x GPUs, 5 x 8 = 40 GPUs.
+- shared cluster to train 1.1B and 3B, each use 20 workers == 20 GPUs.
+- master YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/master-stateful-v2-us-west2.yaml
+- workers YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/worker-stateful-v2-us-west2.yaml
+
+Why created 2 clusters? Because we use spot instances, if the master died, all scripts will crashed.
+
 ## Training scripts and sessions
 
 1. 1.1B, https://github.com/mesolitica/malaya/tree/5.1/pretrained-model/mistral#11b-4096-context-length
