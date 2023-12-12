@@ -265,6 +265,27 @@ This usually happened for bigger models that trained on smaller batch size. Bigg
 1. Reshuffled the dataset by changing the torch seed or change dataset indices. But, we don't do this, we scared the model will missed some of the dataset.
 2. Reduced learning rate temporarily and revert old checkpoints, after stable enough, revert back to old learning rate.
 
+### GPU failure
+
+We hit 3 times GPUs failures,
+
+```
+RuntimeError: ProcessGroupNCCL is only supported with GPUs, no GPUs found!
+```
+
+This can be 2 issues,
+
+1. `nvidia-device-plugin-daemonset` issue.
+2. hardware failure.
+
+For first and second failures, restarted `nvidia-device-plugin-daemonset` for particular node solved the problem, but for the third time we had to delete the node and pray cloud provider gives us a new node,
+
+```bash
+kubectl cordon node
+kubectl drain node
+kubectl delete node node
+```
+
 ## Benchmarking
 
 After done 1 epoch, we benchmarked on Tatabahasa dataset,
