@@ -247,7 +247,7 @@ We created a Kubernetes node group with 10 count of https://azureprice.net/vm/St
 - master YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/master-stateful-v2-us-west2.yaml
 - workers YAML, https://github.com/malaysia-ai/jupyter-gpu/blob/main/ray/worker-stateful-v2-us-west2.yaml
 
-Why created 2 clusters? Because we use spot instances, if the master died, all scripts will crashed.
+Why created 2 clusters? Because we use spot instances, if the master died, all scripts will crashed, so it is better we have 2 masters.
 
 ## Training scripts and sessions
 
