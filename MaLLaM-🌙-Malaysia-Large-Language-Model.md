@@ -11,7 +11,7 @@ We released 3 different sizes,
 It is a non-technical term for pretrained model, https://en.wikipedia.org/wiki/Foundation_models, but in this context, it is a large language model (causal language model) trained on massive dataset.
 
 The term Foundation Model is been legally used in,
-1. United States, the [Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence].(https://en.wikipedia.org/wiki/Executive_Order_14110)
+1. United States, the [Executive Order on the Safe, Secure, and Trustworthy Development and Use of Artificial Intelligence](https://en.wikipedia.org/wiki/Executive_Order_14110).
 2. European Union, the [European Parliament](https://en.wikipedia.org/wiki/European_Parliament)’s negotiated position on the [E.U. AI Act](https://en.wikipedia.org/wiki/Artificial_Intelligence_Act).
 3. United Kingdom, the [Competition and Markets Authority](https://en.wikipedia.org/wiki/Competition_and_Markets_Authority)’s AI Foundation Models: Initial Report.
 
