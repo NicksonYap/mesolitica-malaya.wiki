@@ -21,3 +21,20 @@ Just press drop down button at `Current Model` card, and it will list available 
 
 Personally I like Mistral the most, it can code, it can answer general QA related to the world and the most important is multiturn QA.
 
+## RAG
+
+All models should be able to do RAG including multiturn QA, you just provide context and it should able to answer, example,
+
+<img width="988" alt="Screenshot 2023-12-14 at 10 40 03 PM" src="https://github.com/mesolitica/malaya/assets/19810909/fb2d93ac-a4cb-4507-9204-9b86c0ccbb4a">
+
+<img width="992" alt="Screenshot 2023-12-14 at 10 40 11 PM" src="https://github.com/mesolitica/malaya/assets/19810909/05da9cef-32d9-4f31-a30a-291bf95b3e94">
+
+I copied context from https://www.sinarharian.com.my/article/253799/berita/politik/isu-perkauman-kerajaan-didakwa-terdesak-kaitkan-pemimpin-pn and pasted into the chat and asked `apa isu dengan konteks diatas`, and it replied,
+
+```
+Isu yang dibincangkan dalam artikel ini adalah tentang kenyataan berunsur perkauman yang dikaitkan dengan pemimpin Perikatan Nasional (PN). Artikel ini menyebut bahawa pemimpin PN, termasuk Presiden Pas dan Ketua Pemuda Pas Pulau Pinang, sedang disiasat atas kenyataan tersebut.
+```
+
+After that asked another follow up based on the printscreens.
+
+Currently the UI does not able to upload the documents and we are not intended to add it for now.
