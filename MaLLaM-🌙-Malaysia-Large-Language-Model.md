@@ -334,6 +334,7 @@ Because we use spot instances, total is 17k USD to train 3 different model sizes
 
 1. This is foundation model, not much able can do, we have to finetune MaLLaM 🌙 for instructions dataset, so it will become like ChatGPT, able to have almost human-like conversation and do multiturn QA, we gathered instruction datasets at https://huggingface.co/collections/mesolitica/malay-instructions-dataset-655ad6d1e0a6202d36868e4f and https://huggingface.co/collections/mesolitica/malaysian-synthetic-dataset-656c2673fe7fe0b1e9e25fe2
 2. Multimodal, we are preparing dataset for Vision and Speech, so stay tuned!
+- Vision is done, https://huggingface.co/collections/mesolitica/vision-malaysian-llm-653a16214037a1bc4417eb3a
 
 ## Collaboration
 
