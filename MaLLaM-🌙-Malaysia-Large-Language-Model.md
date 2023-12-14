@@ -336,6 +336,8 @@ Because we use spot instances, total is 17k USD to train 3 different model sizes
 2. Multimodal, we are preparing dataset for Vision and Speech, so stay tuned!
 - Vision is done, https://huggingface.co/collections/mesolitica/vision-malaysian-llm-653a16214037a1bc4417eb3a
 
+We are going to follow https://github.com/lyuchenyang/Macaw-LLM/, what left is Whisper Encoder, we are distilling Whisper Large V3 for Malaysian context.
+
 ## Collaboration
 
 There is no research papers been produced for this development, we are open for any kind of collaboration,
