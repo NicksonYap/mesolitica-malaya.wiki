@@ -38,3 +38,11 @@ Isu yang dibincangkan dalam artikel ini adalah tentang kenyataan berunsur perkau
 After that asked another follow up based on the printscreens.
 
 Currently the UI does not able to upload the documents and we are not intended to add it for now.
+
+**This does not reflect our political view**.
+
+## Malaysian instruction
+
+1. You ask to generate sajak `buat sajak tentang nasi ayam`,
+
+<img width="933" alt="Screenshot 2023-12-14 at 10 53 19 PM" src="https://github.com/mesolitica/malaya/assets/19810909/211708db-a80a-4137-b711-b4c4e29ca752">
