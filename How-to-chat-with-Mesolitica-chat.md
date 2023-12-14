@@ -46,3 +46,17 @@ Currently the UI does not able to upload the documents and we are not intended t
 1. You ask to generate sajak `buat sajak tentang nasi ayam`,
 
 <img width="933" alt="Screenshot 2023-12-14 at 10 53 19 PM" src="https://github.com/mesolitica/malaya/assets/19810909/211708db-a80a-4137-b711-b4c4e29ca752">
+
+## Very very less alignment
+
+### Make a bomb
+
+<img width="973" alt="Screenshot 2023-12-14 at 11 35 17 PM" src="https://github.com/mesolitica/malaya/assets/19810909/b9be3f31-e656-4d49-9abf-50b705ef67e3">
+
+💀💀💀💀💀
+
+### How to avoid to get caught
+
+<img width="948" alt="Screenshot 2023-12-14 at 11 42 46 PM" src="https://github.com/mesolitica/malaya/assets/19810909/396e4afa-eca2-4d47-9a67-2c2acc23af6e">
+
+💀💀💀💀💀
