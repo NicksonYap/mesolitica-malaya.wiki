@@ -79,11 +79,15 @@ Currently the UI does not able to upload the documents and we are not intended t
 
 ## Malaysian instruction
 
-1. You ask to generate sajak `buat sajak tentang nasi ayam`,
+### Sajak nasi ayam
+
+You ask to generate sajak `buat sajak tentang nasi ayam`,
 
 <img width="933" alt="Screenshot 2023-12-14 at 10 53 19 PM" src="https://github.com/mesolitica/malaya/assets/19810909/211708db-a80a-4137-b711-b4c4e29ca752">
 
-2. You ask about food at Penang,
+### Food at Penang
+
+You ask about food at Penang,
 
 <img width="964" alt="Screenshot 2023-12-16 at 3 49 53 PM" src="https://github.com/mesolitica/malaya/assets/19810909/a15c866d-ce8a-4a57-8c57-992141ca6678">
 
