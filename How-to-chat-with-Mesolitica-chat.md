@@ -35,6 +35,28 @@ https://huggingface.co/spaces/mesolitica/malay-llm-leaderboard, currently we onl
 4. Multi-turn Math and Science QA, it can answer mathematics and science follow up questions.
 5. Multi-turn RAG, you can give any document context and it can answer follow up questions based on the context.
 
+### Multi-turn Malaysian QA
+
+You can ask about EPF.
+
+<img width="956" alt="Screenshot 2023-12-16 at 10 17 04 PM" src="https://github.com/mesolitica/malaya/assets/19810909/9e3d5c5d-ec02-4dd2-8014-cfb150443dd9">
+
+### Multi-turn General QA
+
+You can ask about Palestine and Israel conflict.
+
+<img width="939" alt="Screenshot 2023-12-16 at 10 18 03 PM" src="https://github.com/mesolitica/malaya/assets/19810909/2177dc23-b285-4709-97c4-afd7ab102e9d">
+
+### Multi-turn Coding QA
+
+#### How to start Python
+
+<img width="968" alt="Screenshot 2023-12-16 at 10 19 24 PM" src="https://github.com/mesolitica/malaya/assets/19810909/8f4c6311-966c-4c70-a9a3-fdfe6f1adb4f">
+
+#### Sentiment analysis in Python
+
+<img width="938" alt="Screenshot 2023-12-16 at 10 20 46 PM" src="https://github.com/mesolitica/malaya/assets/19810909/dc028a4e-693a-4ea2-9752-25ed545d732e">
+
 ### Multi-turn RAG
 
 All models should be able to do RAG including multiturn QA, you just provide context and it should able to answer, example,
