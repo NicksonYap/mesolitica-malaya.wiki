@@ -11,7 +11,7 @@ This order sorted by descending order in term of speed TPS (Tokens Per Second), 
 
 We going to add more models in the future.
 
-These models is a quick demonstration that the base model can be easily fine-tuned to achieve some performance. It does have minimal moderation mechanisms, so please be patience to us.
+These models is a quick demonstration that the base model can be easily fine-tuned to achieve some performance, we are going to make it in the future. It does have minimal moderation mechanisms, so please be patience to us.
 
 We cannot tell how long we will open this Chat UI to the public due to GPU VM is super expensive, if you found out the chats crashed or no longer respond to you, probably the traffic is busy on that time, chillz ok.
 
