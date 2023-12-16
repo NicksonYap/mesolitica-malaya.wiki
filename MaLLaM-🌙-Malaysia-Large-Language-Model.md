@@ -1,3 +1,5 @@
+**Please make sure login Github account to see the images**.
+
 MaLLaM 🌙 (Malaysia Large Language Model), Malaysian Foundation Model, trained on 349GB JSONL equivalent to 90 Billion tokens.
 
 We released 3 different sizes,
