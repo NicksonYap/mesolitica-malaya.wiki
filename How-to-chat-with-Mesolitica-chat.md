@@ -77,6 +77,14 @@ Currently the UI does not able to upload the documents and we are not intended t
 
 ## Hallucination problem
 
+### Do not 100% believe the outputs
+
+<img width="958" alt="Screenshot 2023-12-16 at 4 10 19 PM" src="https://github.com/mesolitica/malaya/assets/19810909/4214a4b0-3c2b-4bbe-ad42-b21d2d47555c">
+
+**Always always verified the outputs**.
+
+### Short questions problem
+
 Short questions tend to generate rubbish outputs, eg, `1 + 1`,
 
 <img width="963" alt="Screenshot 2023-12-16 at 3 59 21 PM" src="https://github.com/mesolitica/malaya/assets/19810909/9f174ca6-7924-479f-9a95-71dfe1edc86f">
