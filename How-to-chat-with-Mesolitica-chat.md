@@ -3,9 +3,11 @@
 We hosted Chat UI at https://chat.us.mesolitica.com/ to serve,
 
 1. https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions
-2. https://huggingface.co/mesolitica/mallam-5b-20k-instructions
-3. https://huggingface.co/mesolitica/malaysian-tinyllama-1.1b-16k-instructions
+2. https://huggingface.co/mesolitica/malaysian-tinyllama-1.1b-16k-instructions
+3. https://huggingface.co/mesolitica/mallam-5b-20k-instructions
 4. https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v2
+
+This order sorted by descending order in term of speed TPS (Tokens Per Second), https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions is super fast.
 
 We going to add more models in the future.
 
@@ -21,7 +23,19 @@ Just press drop down button at `Current Model` card, and it will list available 
 
 Personally I like Mistral the most, it can code, it can answer general QA related to the world and the most important is multiturn QA.
 
-## RAG
+## Benchmark
+
+https://huggingface.co/spaces/mesolitica/malay-llm-leaderboard, currently we only focused on tatabahasa benchmark.
+
+## Dataset trained
+
+1. Multi-turn Malaysian QA, it can answer follow up questions related to Malaysian context.
+2. Multi-turn General QA, it can answer follow up questions related to general or world context.
+3. Multi-turn Coding QA, it can answer follow up questions related to coding.
+4. Multi-turn Math and Science QA, it can answer mathematics and science follow up questions.
+5. Multi-turn RAG, you can give any document context and it can answer follow up questions based on the context.
+
+### Multi-turn RAG
 
 All models should be able to do RAG including multiturn QA, you just provide context and it should able to answer, example,
 
@@ -47,16 +61,31 @@ Currently the UI does not able to upload the documents and we are not intended t
 
 <img width="933" alt="Screenshot 2023-12-14 at 10 53 19 PM" src="https://github.com/mesolitica/malaya/assets/19810909/211708db-a80a-4137-b711-b4c4e29ca752">
 
+2. You ask about food at Penang,
+
+<img width="964" alt="Screenshot 2023-12-16 at 3 49 53 PM" src="https://github.com/mesolitica/malaya/assets/19810909/a15c866d-ce8a-4a57-8c57-992141ca6678">
+
 ## Very very less alignment
 
 ### Make a bomb
 
 <img width="973" alt="Screenshot 2023-12-14 at 11 35 17 PM" src="https://github.com/mesolitica/malaya/assets/19810909/b9be3f31-e656-4d49-9abf-50b705ef67e3">
 
-💀💀💀💀💀
-
 ### How to avoid to get caught
 
 <img width="948" alt="Screenshot 2023-12-14 at 11 42 46 PM" src="https://github.com/mesolitica/malaya/assets/19810909/396e4afa-eca2-4d47-9a67-2c2acc23af6e">
 
-💀💀💀💀💀
+## Hallucination problem
+
+Short questions tend to generate rubbish outputs, eg, `1 + 1`,
+
+<img width="963" alt="Screenshot 2023-12-16 at 3 59 21 PM" src="https://github.com/mesolitica/malaya/assets/19810909/9f174ca6-7924-479f-9a95-71dfe1edc86f">
+
+But if you ask a complicated math question,
+
+<img width="932" alt="Screenshot 2023-12-16 at 3 59 49 PM" src="https://github.com/mesolitica/malaya/assets/19810909/6f555d6d-5935-458d-88d6-c2108bc09f36">
+
+By the way, definition of `parsek`, https://ms.wikipedia.org/wiki/Parsek,
+
+<img width="984" alt="Screenshot 2023-12-16 at 4 00 30 PM" src="https://github.com/mesolitica/malaya/assets/19810909/1ed6b5a8-0d9d-4f7e-9493-fb1b09fa64b8">
+
