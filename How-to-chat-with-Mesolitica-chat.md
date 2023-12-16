@@ -89,3 +89,4 @@ By the way, definition of `parsek`, https://ms.wikipedia.org/wiki/Parsek,
 
 <img width="984" alt="Screenshot 2023-12-16 at 4 00 30 PM" src="https://github.com/mesolitica/malaya/assets/19810909/1ed6b5a8-0d9d-4f7e-9493-fb1b09fa64b8">
 
+We focused too much on complicated questions and overlooked simple questions, we will solved this problem in the future.
