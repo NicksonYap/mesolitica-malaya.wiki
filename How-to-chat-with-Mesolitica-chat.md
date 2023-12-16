@@ -23,6 +23,51 @@ Just press drop down button at `Current Model` card, and it will list available 
 
 Personally I like Mistral the most, it can code, it can answer general QA related to the world and the most important is multiturn QA.
 
+## Buttons you need to understand
+
+### Download prompt button
+
+<img width="1045" alt="Screenshot 2023-12-16 at 10 54 18 PM" src="https://github.com/mesolitica/malaya/assets/19810909/58c193df-01ca-48b9-9fca-717f091162c9">
+
+This will popup a new JSON page,
+
+```json
+{
+  "note": "This is a preview of the prompt that will be sent to the model when retrying the message. It may differ from what was sent in the past if the parameters have been updated since",
+  "prompt": "<s>[INST] KWSP tu apa [/INST]",
+  "model": "Malaysian Mistral 7B 32k",
+  "parameters": {
+    "temperature": 0.3,
+    "truncate": 15360,
+    "max_new_tokens": 1024,
+    "stop": [
+      "</s>",
+      "[/INST]"
+    ],
+    "top_p": 0.95,
+    "repetition_penalty": 1.15,
+    "top_k": 50,
+    "return_full_text": false
+  }
+}
+```
+
+So you can try by yourself in any local.
+
+### Regenerate
+
+If you are not satisfied with the output, you can always to regenerate,
+
+<img width="960" alt="Screenshot 2023-12-16 at 10 55 32 PM" src="https://github.com/mesolitica/malaya/assets/19810909/d66b1c98-f28c-477c-9ed6-e43aa8971b81">
+
+### Thumbs up or down
+
+If you want to make the models better, please help us on thumbs up or down,
+
+<img width="933" alt="Screenshot 2023-12-16 at 10 56 16 PM" src="https://github.com/mesolitica/malaya/assets/19810909/be813dd5-4c79-4df1-9f27-d45ca4c8cb9b">
+
+Thumps up or down will be part of continuous human feedback loop learning process. 
+
 ## Benchmark
 
 https://huggingface.co/spaces/mesolitica/malay-llm-leaderboard, currently we only focused on tatabahasa benchmark.
