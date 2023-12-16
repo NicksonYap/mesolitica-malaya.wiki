@@ -1,3 +1,5 @@
+**Please make sure login Github account to see the images**.
+
 <img width="1432" alt="Screenshot 2023-12-14 at 10 28 11 PM" src="https://github.com/mesolitica/malaya/assets/19810909/2d7c1db9-acf9-4b6f-8696-1fce33cdfd76">
 
 We hosted Chat UI at https://chat.us.mesolitica.com/ to serve,
