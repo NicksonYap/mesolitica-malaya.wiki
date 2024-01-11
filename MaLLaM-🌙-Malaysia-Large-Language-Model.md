@@ -335,10 +335,15 @@ Because we use spot instances, total is 17k USD to train 3 different model sizes
 ## So, what next?
 
 1. This is foundation model, not much able can do, we have to finetune MaLLaM 🌙 for instructions dataset, so it will become like ChatGPT, able to have almost human-like conversation and do multiturn QA, we gathered instruction datasets at https://huggingface.co/collections/mesolitica/malay-instructions-dataset-655ad6d1e0a6202d36868e4f and https://huggingface.co/collections/mesolitica/malaysian-synthetic-dataset-656c2673fe7fe0b1e9e25fe2
-2. Multimodal, we are preparing dataset for Vision and Speech, so stay tuned!
-- Vision instruction dataset is done, https://huggingface.co/collections/mesolitica/vision-malaysian-llm-653a16214037a1bc4417eb3a
-- Audio encoder is done, https://huggingface.co/collections/mesolitica/malaysian-whisper-6590b6b733d72b44f0cfae79
-- Audio instruction dataset is done, https://huggingface.co/collections/mesolitica/audio-malaysian-llm-6590b69ee7c71d6d9e209104
+2. Multimodal, we are preparing dataset for Vision and Speech.
+
+## 2023-01-11 update
+
+1. Released finetune MaLLaM 1.1B 🌙 for instructions dataset, https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions
+2. Released finetune MaLLaM 5B 🌙 for instructions dataset, https://huggingface.co/mesolitica/mallam-5b-20k-instructions
+3. Vision instruction dataset is done, https://huggingface.co/collections/mesolitica/vision-malaysian-llm-653a16214037a1bc4417eb3a
+4. Audio encoder is done, https://huggingface.co/collections/mesolitica/malaysian-whisper-6590b6b733d72b44f0cfae79
+5. Audio instruction dataset is done, https://huggingface.co/collections/mesolitica/audio-malaysian-llm-6590b69ee7c71d6d9e209104
 
 ## Collaboration
 
