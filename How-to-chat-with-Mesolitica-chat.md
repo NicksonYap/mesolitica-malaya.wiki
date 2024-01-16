@@ -4,14 +4,14 @@
 
 We hosted Chat UI at https://chat.us.mesolitica.com/ to serve,
 
-1. https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions-v2
+1. https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v3.5
 2. https://huggingface.co/mesolitica/malaysian-tinyllama-1.1b-16k-instructions-v2
-3. https://huggingface.co/mesolitica/mallam-5b-20k-instructions-v2
-4. https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v3
+3. https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions-rag
+4. https://huggingface.co/mesolitica/mallam-5b-20k-instructions-v2
 
-This order sorted by descending order in term of speed TPS (Tokens Per Second), https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions-v2 is super fast.
+This order sorted by descending order in term of speed TPS (Tokens Per Second), [https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions-v2 is super fast](https://huggingface.co/mesolitica/mallam-1.1b-20k-instructions-rag).
 
-In order to get the best response, please use [Malaysian Mistral 7B v3 32k context length](https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v3).
+In order to get the best response, please use [Malaysian Mistral 7B v3.5 32k context length](https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v3.5).
 
 These models is a quick demonstration that the base model can be easily fine-tuned to achieve some performance, we are going to make it in the future. It does have minimal moderation mechanisms, so please be patience to us.
 
