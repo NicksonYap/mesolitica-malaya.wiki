@@ -1,0 +1,1 @@
+The wiki pages here are intended for future collaborators to be a handy guide on the general structure of the project as well as explanation on what each file does. 
