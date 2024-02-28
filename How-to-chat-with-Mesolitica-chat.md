@@ -13,7 +13,7 @@ This order sorted by descending order in term of speed TPS (Tokens Per Second), 
 
 In order to get the best response, please use [Malaysian Mistral 7B v3.5 32k context length](https://huggingface.co/mesolitica/malaysian-mistral-7b-32k-instructions-v3.5).
 
-These models is a quick demonstration that the base model can be easily fine-tuned to achieve some performance, we are going to make it in the future. It does have minimal moderation mechanisms, so please be patience to us.
+These models is a quick demonstration that the base model can be easily fine-tuned to achieve some performance, we are going to make it better in the future. It does have minimal moderation mechanisms, so please be patience to us.
 
 We cannot tell how long we will open this Chat UI to the public due to GPU VM is super expensive, if you found out the chats crashed or no longer respond to you, probably the traffic is busy on that time, chillz ok.
 
