@@ -529,6 +529,8 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/a6d825d2-3c86-44c0-b9ef-ccb032c0daa5
+
 ```
 Perbuatan syirik jali merujuk kepada tindakan menyeru atau berdoa pada selain Allah SWT dengan harapan atau keyakinan bahawa mereka dapat memberikan perlindungan, pertolongan atau keredaan. Ini adalah perbuatan yang sangat tercela dan dilarang dalam agama Islam.
 
@@ -553,7 +555,7 @@ Walau bagaimanapun, semua pilihan ini juga berkait rapat antara satu sama lain k
 Oleh itu, jawapan yang betul untuk soalan ini adalah $boxed{A}$.
 ```
 
-Reasoning support open questions, multiple choice question, translation, dialect translation, mathematics, science and Maktabah Al-Bakri.
+Reasoning support open question, multiple choice question, translation, dialect translation, mathematics, science and Maktabah Al-Bakri.
 
 ### Longer respond
 
@@ -594,6 +596,8 @@ generate_ids = generation_output[:, inputs.input_ids.size(1):]
 output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
 print(output)
 ```
+
+https://github.com/user-attachments/assets/5b9ff636-1c13-4f04-8b9a-461f7f034abc
 
 ````
 Pengurangan dimensi (dimensionality reduction) adalah teknik penting dalam analisis data yang membantu mengurangkan bilangan ciri atau atribut sambil mengekalkan maklumat utama dari dataset asal. Dalam konteks pemprosesan imej menggunakan PyTorch, ini sering digunakan untuk memudahkan model pembelajaran mendalam tanpa kehilangan terlalu banyak informasi.
