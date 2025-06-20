@@ -7,6 +7,7 @@ We recently released Audio LLM and Speech LLM that been trained on top of https:
 - Projection, Embedding and LM Head layers are done in full parameter finetuning.
 - LoRA for other linear layers with rank 64 and alpha 128.
 - Training done in multipacking with 8192 context length.
+- The model is slightly better compared to Qwen2 Audio Base
 - List of dataset inside model card.
 
 2. Speech LLM, https://huggingface.co/mesolitica/Malaysian-Qwen2.5-7B-Speech-Instruct,
@@ -24,7 +25,11 @@ You can try more examples at https://github.com/mesolitica/malaya-speech/tree/ma
 
 ### Multiturn
 
+You can add long context in the first chat,
+
 ### Voice assistant mode
+
+**Right now the voice assistant mode only respond less than 300 characters, we are going to make it more flexible in the future**.
 
 ### Complex system prompt
 
@@ -38,7 +43,19 @@ You can try more examples at https://github.com/mesolitica/malaya-speech/tree/ma
 
 ## vLLM OpenAI Compatible
 
-You can use this fork to serve the model in vLLM, https://github.com/mesolitica/vllm-llmaudio, serving steps inside repository README.
+You can use this fork to serve the model in vLLM, https://github.com/mesolitica/vllm-llmaudio
+
+### Installation
+
+```bash
+```
+
+### Serving
+
+```bash
+```
+
+### Request
 
 To start is very simple,
 
