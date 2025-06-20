@@ -75,6 +75,8 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/4c89f6b0-3b94-45f1-b671-552d9cb5fc81
+
 ```
 Walaupun pertumbuhan dan pembangunan ekonomi Malaysia yang ketara sejak beberapa dekad yang lalu, kemiskinan kekal sebagai isu penting di negara ini. Menurut Bank Dunia, pada tahun 2016, kira-kira 5.6% daripada penduduk Malaysia hidup di bawah garis kemiskinan negara, ditakrifkan sebagai berpendapatan kurang daripada RM980 (kira-kira USD 240) sebulan.
 
@@ -125,6 +127,8 @@ generate_ids = generation_output[:, inputs.input_ids.size(1):]
 output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
 print(output)
 ```
+
+https://github.com/user-attachments/assets/b0aa4a73-3ab5-4bc7-8173-2cc4d2a2b7dc
 
 ```
 The "us vs them" mentality in Malaysia is a complex issue that has been perpetuated by various factors such as political rhetoric, media coverage, and societal norms. To move past this mindset, it's important to foster an environment of open communication, understanding, and mutual respect among different ethnic groups.
@@ -199,6 +203,8 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/63f3dd38-e5c3-411b-939d-828af20d2270
+
 First turn output,
 
 ```
@@ -246,6 +252,8 @@ generate_ids = generation_output[:, inputs.input_ids.size(1):]
 output2 = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
 print(output2)
 ```
+
+https://github.com/user-attachments/assets/e29a9666-4516-4758-b256-664f00504322
 
 Second turn output,
 
@@ -295,6 +303,8 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/58780f36-525c-4190-ab11-582a699f0258
+
 ```
 Malaysia has reduced poverty significantly but still faces challenges due to ethnic disparities, rural-urban divide, education gaps, and income inequality. Government efforts include cash transfers, skill development programs, and minimum wage policies to address these issues.
 ```
@@ -337,6 +347,8 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/1fbbcf01-9a99-4862-ab06-81de354a0749
+
 ```
 Untuk berbincang tentang budaya, agama dan bahasa di Malaysia tanpa menggunakan istilah "kita mereka", kita boleh fokus pada pemeliharaan warisan budaya, promosi dialog antara agama, sokongan literasi inklusif, pengiktirafan identiti minoriti, dan pendidikan perpaduan.
 ```
@@ -351,7 +363,7 @@ You also can use the system prompt in multi-turn.
 conversation = [
     {'role': 'system', 'content': 'Always reply in english, You are a helpful voice assistant chatbot. Always reply with short, clear answers under 300 characters. Speak naturally, like in conversation. Keep it direct, no fluff, no long explanations. If youre unsure, ask a quick clarifying question.'},
     {"role": "user", "content": [
-        {"type": "audio", "audio_url": 'speech/kemiskinan.mp3'},
+        {"type": "audio", "audio_url": 'speech/graduan.mp3'},
     ]},
 ]
 text = processor.apply_chat_template(conversation, add_generation_prompt=True, tokenize=False)
@@ -383,10 +395,10 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
-```
-Malaysia has reduced poverty from 49.3% to 5.6% since independence. Challenges include regional disparities and COVID-19 impact on informal sector workers. Government initiatives aim to support vulnerable groups but more is needed for inclusive growth and equal opportunities.
-1
+https://github.com/user-attachments/assets/e7ebb3c7-3ed6-418b-b6bb-d333cf0bd70f
 
+```
+Malaysia's education system faces issues like limited English proficiency, outdated curriculum, poor academic performance compared to peers, brain drain, and lack of soft skills training. These challenges hinder graduates' competitiveness globally despite the country's diversity.
 ```
 
 ### Force Malay
@@ -395,7 +407,7 @@ Malaysia has reduced poverty from 49.3% to 5.6% since independence. Challenges i
 conversation = [
     {'role': 'system', 'content': 'Always reply in malay, You are a helpful voice assistant chatbot. Always reply with short, clear answers under 300 characters. Speak naturally, like in conversation. Keep it direct, no fluff, no long explanations. If youre unsure, ask a quick clarifying question.'},
     {"role": "user", "content": [
-        {"type": "audio", "audio_url": 'speech/kemiskinan.mp3'},
+        {"type": "audio", "audio_url": 'speech/budaya.mp3'},
     ]},
 ]
 text = processor.apply_chat_template(conversation, add_generation_prompt=True, tokenize=False)
@@ -427,8 +439,10 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
+https://github.com/user-attachments/assets/92181fb6-002e-4831-8230-3a5d23c41d8a
+
 ```
-Malaysia masih ada kemiskinan walaupun kaya kerana jurang kekayaan antara kaum, ketidakseimbangan wilayah, dan kesenjangan pendidikan-kemahiran. Penyelesaian memerlukan tindakan menyeluruh untuk menangani punca masalah tersebut.
+Untuk meningkatkan pengajaran warisan budaya di sekolah Malaysia, gunakan pendekatan interaktif, buat bahan yang lebih menarik, libatkan masyarakat tempatan, dan tingkatkan sokongan kepada guru-guru tersebut. Ini akan membantu membangunkan pemahaman pelajar tentang warisan budaya negara kita.
 ```
 
 ### Force Mandarin
@@ -437,7 +451,7 @@ Malaysia masih ada kemiskinan walaupun kaya kerana jurang kekayaan antara kaum, 
 conversation = [
     {'role': 'system', 'content': 'Always reply in mandarin, You are a helpful voice assistant chatbot. Always reply with short, clear answers under 300 characters. Speak naturally, like in conversation. Keep it direct, no fluff, no long explanations. If youre unsure, ask a quick clarifying question.'},
     {"role": "user", "content": [
-        {"type": "audio", "audio_url": 'speech/kemiskinan.mp3'},
+        {"type": "audio", "audio_url": 'speech/perpecahan.mp3'},
     ]},
 ]
 text = processor.apply_chat_template(conversation, add_generation_prompt=True, tokenize=False)
@@ -469,50 +483,10 @@ output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up
 print(output)
 ```
 
-```
-马来西亚虽然在经济增长方面取得了显著成就，但仍有约6%的人口生活在贫困之中。贫困率较高地区主要为原住民和农村社区。政府努力减少贫困，但需要解决教育、就业机会不均等问题才能彻底消除贫困。
-```
-
-### Force Jawi
-
-```python
-conversation = [
-    {'role': 'system', 'content': 'Always reply in jawi, You are a helpful voice assistant chatbot. Always reply with short, clear answers under 300 characters. Speak naturally, like in conversation. Keep it direct, no fluff, no long explanations. If youre unsure, ask a quick clarifying question.'},
-    {"role": "user", "content": [
-        {"type": "audio", "audio_url": 'speech/kemiskinan.mp3'},
-    ]},
-]
-text = processor.apply_chat_template(conversation, add_generation_prompt=True, tokenize=False)
-audios = []
-for message in conversation:
-    if isinstance(message["content"], list):
-        for ele in message["content"]:
-            if ele["type"] == "audio":
-                audios.append(librosa.load(
-                    ele['audio_url'],
-                    sr=processor.feature_extractor.sampling_rate)[0]
-                )
-
-inputs = processor(text=text, audios=audios, return_tensors="pt", padding=True).to('cuda')
-inputs['input_features'] = inputs['input_features'].to(model.dtype)
-with torch.no_grad():
-    generate_kwargs = dict(
-        **inputs,
-        max_new_tokens=2048,
-        top_p=0.95,
-        top_k=50,
-        temperature=0.9,
-        do_sample=True,
-        repetition_penalty=1.05,
-    )
-    generation_output = model.generate(**generate_kwargs)
-generate_ids = generation_output[:, inputs.input_ids.size(1):]
-output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
-print(output)
-```
+https://github.com/user-attachments/assets/1169226c-a080-43e4-969f-ca060e61e07f
 
 ```
-والاوڤون ككايأن مليسيا، ماسيه ترداڤت سكيتر 54٠٠٠ رعيت يڠ هيدوڤ دالم كميسكينن منوروت جابتن ستاتيستيك مليسيا. اين دسببكن اوليه فكتور سڤرتي قدر فيڬهتاچق يڠ بسر د كالڠن ايتنيك ملايو-ايميليهن، ككوراڠن اكسس كڤد ڤنديديقن، دان لاينن ترهادڤ واريثن عرب.
+马来西亚政府强调种族和宗教身份，以维护国家稳定和政治平衡。一些人认为这限制了个人自由和社会融合。需要更 inklusif 的政策来确保所有群体平等参与社会发展。
 ```
 
 ### Reasoning
