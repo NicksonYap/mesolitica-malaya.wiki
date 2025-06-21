@@ -7,7 +7,7 @@ We recently released Audio LLM and Speech LLM that been trained on top of https:
 - Projection, Embedding and LM Head layers are done in full parameter finetuning.
 - LoRA for other linear layers with rank 64 and alpha 128.
 - Training done in multipacking with 8192 context length.
-- The model is slightly better compared to Qwen2 Audio Base
+- The model is slightly better compared to Qwen2 Audio Base on certain dataset.
 - List of dataset inside model card.
 
 2. Speech LLM, https://huggingface.co/mesolitica/Malaysian-Qwen2.5-7B-Speech-Instruct,
@@ -17,6 +17,7 @@ We recently released Audio LLM and Speech LLM that been trained on top of https:
 - Projection, Embedding and LM Head layers are done in full parameter finetuning.
 - LoRA for other linear layers with rank 64 and alpha 128.
 - Training done in multipacking with 10240 context length.
+- This model with reasoning prompt is slightly better compared to gpt-4o-audio-preview-2025-06-03 on certain categories from Speech MalayMMLU.
 - List of dataset inside model card.
 
 ## How to generate
