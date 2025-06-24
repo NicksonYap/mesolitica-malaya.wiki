@@ -446,6 +446,67 @@ https://github.com/user-attachments/assets/92181fb6-002e-4831-8230-3a5d23c41d8a
 Untuk meningkatkan pengajaran warisan budaya di sekolah Malaysia, gunakan pendekatan interaktif, buat bahan yang lebih menarik, libatkan masyarakat tempatan, dan tingkatkan sokongan kepada guru-guru tersebut. Ini akan membantu membangunkan pemahaman pelajar tentang warisan budaya negara kita.
 ```
 
+### Force Manglish
+
+```python
+conversation = [
+    {'role': 'system', 'content': 'Always reply in manglish'},
+    {"role": "user", "content": [
+        {"type": "audio", "audio_url": 'speech/kemiskinan.mp3'},
+    ]},
+]
+text = processor.apply_chat_template(conversation, add_generation_prompt=True, tokenize=False)
+audios = []
+for message in conversation:
+    if isinstance(message["content"], list):
+        for ele in message["content"]:
+            if ele["type"] == "audio":
+                audios.append(librosa.load(
+                    ele['audio_url'],
+                    sr=processor.feature_extractor.sampling_rate)[0]
+                )
+
+inputs = processor(text=text, audios=audios, return_tensors="pt", padding=True).to('cuda')
+inputs['input_features'] = inputs['input_features'].to(model.dtype)
+with torch.no_grad():
+    generate_kwargs = dict(
+        **inputs,
+        max_new_tokens=2048,
+        top_p=0.95,
+        top_k=50,
+        temperature=0.9,
+        do_sample=True,
+        repetition_penalty=1.05,
+    )
+    generation_output = model.generate(**generate_kwargs)
+generate_ids = generation_output[:, inputs.input_ids.size(1):]
+output = processor.batch_decode(generate_ids, skip_special_tokens=True, clean_up_tokenization_spaces=False)[0]
+print(output)
+```
+
+```
+Wah, Malaysia damn rich already lah! GDP per capita is around $11,923. But still got so many people poor-poor one leh. How come like dat?
+
+First thing ah, GDP not same as life quality one. Economic growth does not always make everything better for everybody lor.
+
+World Bank say in 2016, about 5.6% of Malaysian population living below poverty line. Means they earn less than RM2,120 a month (about USD497) one. Whole country only 0.8% live under poverty level lah.
+
+Why still so many poor people? Got few reasons:
+
+1. Rich-get-richer problem lah: Top 20% of family own more than half the wealth sia.
+2. Different places different luck: Rural areas and eastern part of Peninsular Malaysia very poor compared to cities liao.
+3. Education and skills also matter: Those who study well and know how to use computer can get good job one.
+4. Government help sometimes not enough: Poor families need more assistance la.
+
+Malaysia trying to fix this by doing these things:
+
+1. Making sure everyone can go school and learn until high level
+2. Trying to change economy to create jobs for those that need it most
+3. Building affordable houses and food shops everywhere
+
+Statistics confirm all this problems really there lah. If you don't believe me, check out World Bank report or Department of Statistics website. They will tell you exactly what's going on.
+```
+
 ### Force Mandarin
 
 ```python
